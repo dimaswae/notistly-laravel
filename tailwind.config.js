@@ -7,6 +7,7 @@ export default {
         './vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php',
         './storage/framework/views/*.php',
         './resources/views/**/*.blade.php',
+        "./resources/**/*.js",
         './resources/js/**/*.vue',
     ],
 
@@ -16,10 +17,12 @@ export default {
                 sans: ['Figtree', ...defaultTheme.fontFamily.sans],
             },
             colors: {
-                primary: '#1D1614',
-                light: '#F6F3EB',
-                accent: '#5E493E',
-            }
+                'stormy-teal': '#16697A',
+                'pacific-blue': '#489FB5',
+                'sky-blue': '#82C0CC',
+                'alabaster-grey': '#EDE7E3',
+                'amber-glow': '#FFA62B',
+            },
         },
     },
 
