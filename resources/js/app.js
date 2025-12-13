@@ -6,6 +6,12 @@ import { resolvePageComponent } from 'laravel-vite-plugin/inertia-helpers';
 import { createApp, h } from 'vue';
 import { ZiggyVue } from '../../vendor/tightenco/ziggy';
 
+// Import Inter font
+import '@fontsource/inter/400.css';  // Regular
+import '@fontsource/inter/500.css';  // Medium
+import '@fontsource/inter/600.css';  // SemiBold
+import '@fontsource/inter/700.css';  // Bold
+
 const appName = import.meta.env.VITE_APP_NAME || 'Laravel';
 
 createInertiaApp({

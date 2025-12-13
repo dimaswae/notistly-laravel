@@ -5,7 +5,9 @@ import vue from '@vitejs/plugin-vue';
 export default defineConfig({
     plugins: [
         laravel({
-            input: 'resources/js/app.js',
+            input: [
+                'resources/js/app.js', // Entry point untuk JS
+            ],
             refresh: true,
         }),
         vue({
@@ -17,4 +19,9 @@ export default defineConfig({
             },
         }),
     ],
+    resolve: {
+        alias: {
+            '@': '/resources/js', // Alias untuk memudahkan import
+        },
+    },
 });

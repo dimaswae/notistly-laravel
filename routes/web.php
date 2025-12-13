@@ -28,5 +28,9 @@ Route::get('/notes', function () {
     return Inertia::render('Notes/Index');
 })->middleware(['auth']);
 
+// Test route untuk design system
+Route::get('/test-tailwind', function () {
+    return view('test-tailwind');
+});
 
 require __DIR__.'/auth.php';
